@@ -2,11 +2,17 @@
 
 [← Назад](../index.md)
 
-Правила для `frontend-core` (React + TypeScript + Vite SPA).
+Правила для frontend-модулей (React 19 + TypeScript + Vite + Tailwind).
+Правила сгруппированы по сути, не по файлам — файл применим везде, где
+есть соответствующий слой или объект.
 
 ## Правила
 
-- [components.md](components.md) — структура React-компонентов
-- [api-client.md](api-client.md) — вызовы backend API из frontend
-- [routing.md](routing.md) — маршрутизация
-- [i18n.md](i18n.md) — интернационализация
+- [api-client.md](api-client.md) — вызовы backend API, типизация ответов,
+  обработка ошибок HTTP
+- [components.md](components.md) — React-компоненты, структура фичи, стили
+- [routing.md](routing.md) — маршруты, guards, ленивая загрузка
+- [testing.md](testing.md) — Vitest, рендеринг компонентов, моки
+
+Сквозные правила (комментарии, тесты, коммиты, обработка ошибок) — в
+[shared/](../shared/index.md).

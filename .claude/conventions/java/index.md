@@ -2,7 +2,7 @@
 
 [← Назад](../index.md)
 
-Правила для backend-модулей проекта AgentOrchestra (Java 21, Spring Boot 4.1.0,
+Правила для backend-модулей (Java 21, Spring Boot 4.1.0,
 Maven multi-module). Правила сгруппированы по сути, не по модулю — файл
 применим везде, где есть соответствующий слой или объект.
 
@@ -17,3 +17,4 @@ Maven multi-module). Правила сгруппированы по сути, н
   `controller/api/` со Swagger
 - [mapstruct.md](mapstruct.md) — MapStruct-мапперы
 - [liquibase.md](liquibase.md) — миграции БД
+- [testing.md](testing.md) — интеграционные тесты backend (MockMvc, embedded Postgres)
